@@ -23,7 +23,6 @@ type CurrentSupply {
     usdValue: Float!
     price: Float!
     lastUpdated: BigInt!
-    chainId: String!
 }
 
 type AggDailySnapshot {
@@ -46,5 +45,4 @@ type DailySnapshot {
     usdValue: Float!
     price: Float!
     timestamp: BigInt!
-    chainId: String!
 }
