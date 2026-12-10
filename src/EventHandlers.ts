@@ -290,7 +290,6 @@ indexer.onEvent(
     usdValue: 0.0,
     price: 0.0,
     lastUpdated: BigInt(0),
-    chainId,
   });
 
   let newCurrentTotal = current.totalSupply;
@@ -357,7 +356,6 @@ indexer.onEvent(
     usdValue: usdValueCurrent,
     price: current.price,
     timestamp: BigInt(timestamp),
-    chainId,
   });
 
   // Aggregate Daily Snapshot
@@ -478,7 +476,6 @@ indexer.onEvent(
       usdValue: 0.0,
       price: 0.0,
       lastUpdated: BigInt(0),
-      chainId,
     });
 
     const normalizedCurrent = Number(current.totalSupply) / 10 ** decimal;
@@ -506,7 +503,6 @@ indexer.onEvent(
       usdValue: usdValueCurrent,
       price,
       timestamp: BigInt(timestamp),
-      chainId,
     });
 
     const aggDailyId = `agg-daily-${name}-${today}`;
@@ -595,7 +591,6 @@ indexer.onEvent(
     usdValue: 0.0,
     price: 0.0,
     lastUpdated: BigInt(0),
-    chainId,
   });
 
   const normalizedCurrent = Number(current.totalSupply) / 10 ** decimal;
@@ -623,7 +618,6 @@ indexer.onEvent(
     usdValue: usdValueCurrent,
     price,
     timestamp: BigInt(timestamp),
-    chainId,
   });
 
   // Aggregate Daily Snapshot
